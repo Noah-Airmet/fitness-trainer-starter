@@ -112,3 +112,7 @@ Muscle map paths adapted from
 [react-muscle-highlighter](https://github.com/soroojshehryar/react-muscle-highlighter)
 (MIT, see `data/muscles/README.md`). Exercise stills link to
 [free-exercise-db](https://github.com/yuhonas/free-exercise-db) (Unlicense).
+
+The [dashboard icons](assets/v2/icons.js) use paths from
+[Lucide](https://github.com/lucide-icons/lucide), including icons derived
+from Feather. Their [ISC and MIT notices](assets/v2/LICENSE-lucide.txt) apply.
